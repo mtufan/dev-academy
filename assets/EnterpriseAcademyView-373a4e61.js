@@ -1,4 +1,4 @@
-import{r as w,j as l}from"./index-f456fe2f.js";/**
+import{r as w,j as l}from"./index-52e6fed3.js";/**
  * @license lucide-react v0.441.0 - ISC
  *
  * This source code is licensed under the ISC license.
